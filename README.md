@@ -1,4 +1,3 @@
-# manong-app-
 # Manong — A Commuter Assistance Platform
 
 ## Project Overview

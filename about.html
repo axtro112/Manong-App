@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manong App</title>
+  <meta name="description" content="Landmark-first directions, minimum fares, and community-powered routes for commuters." />
+  <meta property="og:title" content="Manong App" />
+  <meta property="og:description" content="Landmark-first directions. Transparent fares. Community-powered routes." />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Manong App home">
+      <img src="assets/images/manong-logo.png" alt="" />
+      <span class="brand">Manong App</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="ph ph-list" aria-hidden="true"></i>
+    </button>
+    <nav aria-label="Main" class="nav-menu" id="navMenu">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home" class="">Home</a></li>
+        <li><a href="about.html" data-i18n="nav_about" class="active">About</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact" class="">Contact</a></li>
+      </ul>
+      <div class="nav-footer">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" data-lang="en" aria-pressed="true" onclick="window.switchToEN()">EN</button>
+          <button type="button" data-lang="fil" aria-pressed="false" onclick="window.switchToFIL()">FIL</button>
+        </div>
+        \1<i class="ph ph-moon" aria-hidden="true"></i>\2
+      </div>
+    </nav>
+    <div class="nav-controls">
+      <div class="lang-toggle" role="group" aria-label="Language toggle">
+        <button type="button" data-lang="en" aria-pressed="true" onclick="window.switchToEN()">EN</button>
+        <button type="button" data-lang="fil" aria-pressed="false" onclick="window.switchToFIL()">FIL</button>
+      </div>
+      \1<i class="ph ph-moon" aria-hidden="true"></i>\2
+    </div>
+  </div>
+</header>
+<main id="main" class="container">
+
+  <article class="hero-card">
+    <h1 data-i18n="about_title">About Manong App</h1>
+    <p class="lead" data-i18n="about_intro">We’re building a commuter helper for clear, landmark-based directions, transparent fares, and a constructive route community.</p>
+    <h2 data-i18n="about_who">Who it’s for</h2>
+    <p data-i18n="about_who_body">Anyone commuting in Philippine cities — jeepney, bus, rail, tricycle — who prefers landmarks over street names.</p>
+    <h2 data-i18n="about_fare">Why fares matter</h2>
+    <p data-i18n="about_fare_body">Knowing the minimum fare upfront helps commuters plan and avoid surprises.</p>
+    <h2 data-i18n="about_comm">Community guidelines</h2>
+    <p data-i18n="about_comm_body">Constructive, respectful route sharing. Moderation will keep spam and unsafe content out.</p>
+    <h2 data-i18n="roadmap">Roadmap (high-level)</h2>
+    <p data-i18n="roadmap_body">Phase 1: core app & data • Phase 2: fare coverage expansion • Phase 3: community tools.</p>
+    <figure class="section-illustration">
+      <img src="assets/images/about-jeepney-illustration-enhanced.png" alt="A jeepney illustration with a question mark" />
+    </figure>
+  </article>
+
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div class="slots">
+      <span>&copy; <span id="year"></span> Manong App — <span data-i18n="footer_rights">All rights reserved.</span></span>
+      <a href="#" data-i18n="footer_privacy">Privacy</a>
+    </div>
+    <div class="slots">
+      <!-- Reserved slots for future social links -->
+      <span class="help">Placeholders for future icons/links</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manong App</title>
+  <meta name="description" content="Landmark-first directions, minimum fares, and community-powered routes for commuters." />
+  <meta property="og:title" content="Manong App" />
+  <meta property="og:description" content="Landmark-first directions. Transparent fares. Community-powered routes." />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Manong App home">
+      <img src="assets/images/manong-logo.png" alt="" />
+      <span class="brand">Manong App</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="ph ph-list" aria-hidden="true"></i>
+    </button>
+    <nav aria-label="Main" class="nav-menu" id="navMenu">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home" class="">Home</a></li>
+        <li><a href="about.html" data-i18n="nav_about" class="">About</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-footer">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" data-lang="en" aria-pressed="true" onclick="window.switchToEN()">EN</button>
+          <button type="button" data-lang="fil" aria-pressed="false" onclick="window.switchToFIL()">FIL</button>
+        </div>
+        \1<i class="ph ph-moon" aria-hidden="true"></i>\2
+      </div>
+    </nav>
+    <div class="nav-controls">
+      <div class="lang-toggle" role="group" aria-label="Language toggle">
+        <button type="button" data-lang="en" aria-pressed="true" onclick="window.switchToEN()">EN</button>
+        <button type="button" data-lang="fil" aria-pressed="false" onclick="window.switchToFIL()">FIL</button>
+      </div>
+      \1<i class="ph ph-moon" aria-hidden="true"></i>\2
+    </div>
+  </div>
+</header>
+<main id="main" class="container">
+
+  <section class="hero-card">
+    <h1 data-i18n="contact_title">Contact Us</h1>
+    <p class="lead" data-i18n="contact_intro">Questions, feedback, or partnership ideas? Send a note below.</p>
+    <form data-contact novalidate>
+      <div class="form-row">
+        <label>
+          <span data-i18n="form_name">Name</span><br/>
+          <input name="name" required />
+        </label>
+        <label>
+          <span data-i18n="form_email">Email</span><br/>
+          <input name="email" type="email" required />
+        </label>
+      </div>
+      <label>
+        <span data-i18n="form_message">Message</span><br/>
+        <textarea name="message" rows="6" required></textarea>
+      </label>
+      <div class="form-actions">
+        <button class="button" type="submit" data-i18n="form_send">Send</button>
+        <span class="help">Front-end only demo — connect to a form service later.</span>
+      </div>
+    </form>
+
+    <div class="faq">
+      <h2 data-i18n="faq_title">Frequently asked questions</h2>
+      <details>
+        <summary data-i18n="faq_q1">Is the fare shown final?</summary>
+        <p data-i18n="faq_a1">No. The site shows a minimum fare estimate for guidance only.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q2">Does it work without internet?</summary>
+        <p data-i18n="faq_a2">Not yet. Offline support is planned.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q3">Can I add my own route?</summary>
+        <p data-i18n="faq_a3">Yes, community route sharing is part of the roadmap.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q4">Will there be safety features?</summary>
+        <p data-i18n="faq_a4">Yes. We plan to flag unsafe segments and highlight safer alternatives.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq_q5">What cities will be supported first?</summary>
+        <p data-i18n="faq_a5">We are prioritizing major PH metros, with broader coverage to follow.</p>
+      </details>
+    </div>
+
+    <figure class="section-illustration faq-illustration">
+      <img src="assets/images/Colorful Cartoon Cityscape with Jeepney.png" alt="Colorful cityscape with a jeepney driving along the road" />
+    </figure>
+  </section>
+
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div class="slots">
+      <span>&copy; <span id="year"></span> Manong App — <span data-i18n="footer_rights">All rights reserved.</span></span>
+      <a href="#" data-i18n="footer_privacy">Privacy</a>
+    </div>
+    <div class="slots">
+      <!-- Reserved slots for future social links -->
+      <span class="help">Placeholders for future icons/links</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

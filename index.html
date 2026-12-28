@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="/assets/images/manong-logo.pngs">
+  <link rel="icon" href="/manong-site - Copy/assets/images/manonglogoinitial.png" />
+  <title>Manong App</title>
+  <meta name="description" content="Landmark-first directions, minimum fares, and community-powered routes for commuters." />
+  <meta property="og:title" content="Manong App" />
+  <meta property="og:description" content="We Make Your Commute Easier." />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Manong App home">
+      <img src="assets/images/manong-logo.png" alt="" />
+      <span class="brand">Manong App</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="ph ph-list" aria-hidden="true"></i>
+    </button>
+    <nav aria-label="Main" class="nav-menu" id="navMenu">
+      <ul>
+        <li><a href="#home" data-i18n="nav_home" class="active">Home</a></li>
+        <li><a href="#about" data-i18n="nav_about" class="">About</a></li>
+        <li><a href="#contact" data-i18n="nav_contact" class="">Contact</a></li>
+      </ul>
+      <div class="nav-footer">
+        <div class="nav-footer-item">
+          <span class="nav-footer-label">Switch language</span>
+          <div class="lang-toggle" role="group" aria-label="Language toggle">
+            <button type="button" data-lang="en" aria-pressed="true" onclick="window.switchToEN()">EN</button>
+            <button type="button" data-lang="fil" aria-pressed="false" onclick="window.switchToFIL()">FIL</button>
+          </div>
+        </div>
+        <div class="nav-footer-item">
+          <span class="nav-footer-label">Switch appearance</span>
+          <button class="dark-mode-toggle" type="button" aria-label="Switch to dark mode">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-controls">
+      <div class="lang-toggle" role="group" aria-label="Language toggle">
+        <button type="button" data-lang="en" aria-pressed="true" onclick="window.switchToEN()">EN</button>
+        <button type="button" data-lang="fil" aria-pressed="false" onclick="window.switchToFIL()">FIL</button>
+      </div>
+      <button class="dark-mode-toggle" type="button" aria-label="Switch to dark mode">
+        <i class="ph ph-moon" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" class="container">
+
+  <!-- HOME SECTION -->
+
+  <section id="home" class="page-section">
+
+  <section class="hero">
+    <div class="hero-card">
+      <h1 data-i18n="hero_title">We Make Your Commute Easier.</h1>
+      <p class="lead" data-i18n="hero_lead">Your Everyday Commute Companion</p>
+      <p class="hero-description" data-i18n="hero_support">Explore routes, check fares, and use familiar landmarks to travel across the Philippines with confidence.</p>
+      <div class="cta-row">
+        <a class="button" href="#contact" data-i18n="cta_primary">Get Updates</a>
+        <a class="button secondary" href="#about" data-i18n="cta_secondary">Learn more</a>
+      </div>
+    </div>
+    <div class="image-slider">
+      <div class="slider-container">
+        <img src="assets/images/Jeep1-800x445.jpg" alt="Colorful jeepneys at terminal" class="slider-image active">
+        <img src="assets/images/jeep2.jpg" alt="Jeepneys on Manila street" class="slider-image">
+        <img src="assets/images/jeep3.jpg" alt="Traditional jeepneys in traffic" class="slider-image">
+      </div>
+      <button class="slider-btn prev" aria-label="Previous image"><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+      <button class="slider-btn next" aria-label="Next image"><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+      <div class="slider-dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission-vision">
+    <div class="mission-card">
+      <h2 data-i18n="mission_title">Our Mission</h2>
+      <p data-i18n="mission_body">To develop an accessible and user-friendly commuter assistance platform that helps Filipinos navigate public transportation with greater ease and confidence. Manong aims to simplify access to transportation information, assist commuters in understanding available routes and fares, and provide practical guidance for making informed travel decisions.</p>
+    </div>
+    <div class="vision-card">
+      <h2 data-i18n="vision_title">Our Vision</h2>
+      <p data-i18n="vision_body">To become a trusted digital commuting companion for Filipinos by making public transportation information more accessible, understandable, and convenient. Manong envisions a future where commuters can confidently explore unfamiliar destinations, understand their transportation options, and experience a simpler and more informed commuting journey throughout the Philippines.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="how_it_works">How it works</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 data-i18n="step1_title">Pin by landmark</h3>
+        <p data-i18n="step1_body">Choose a familiar landmark near your destination to get oriented faster.</p>
+        <div class="photo-carousel" data-photo-carousel role="group" aria-roledescription="carousel" aria-label="Landmark photos">
+          <img class="photo-slide is-active" data-photo-slide src="assets/images/landmark-robinsons-dasmarinas.png" alt="Robinsons Place Dasmariñas" />
+          <img class="photo-slide" data-photo-slide src="assets/images/landmark-church.png" alt="Church landmark" aria-hidden="true" />
+          <img class="photo-slide" data-photo-slide src="assets/images/landmark-local-street.png" alt="Local shops along a neighborhood street" aria-hidden="true" />
+          <img class="photo-slide" data-photo-slide src="assets/images/landmark-imus-heritage.png" alt="Historic church and local vehicles in Imus" aria-hidden="true" />
+          <button class="photo-carousel-button photo-carousel-prev" type="button" data-photo-prev aria-label="Previous landmark photo">‹</button>
+          <button class="photo-carousel-button photo-carousel-next" type="button" data-photo-next aria-label="Next landmark photo">›</button>
+          <div class="photo-carousel-dots" role="group" aria-label="Choose a landmark photo">
+            <button class="photo-carousel-dot" type="button" data-photo-dot="0" aria-label="Show landmark photo 1" aria-current="true"></button>
+            <button class="photo-carousel-dot" type="button" data-photo-dot="1" aria-label="Show landmark photo 2" aria-current="false"></button>
+            <button class="photo-carousel-dot" type="button" data-photo-dot="2" aria-label="Show landmark photo 3" aria-current="false"></button>
+            <button class="photo-carousel-dot" type="button" data-photo-dot="3" aria-label="Show landmark photo 4" aria-current="false"></button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="step2_title">See minimum fare</h3>
+        <p data-i18n="step2_body">Preview the minimum fare so you can plan your budget.</p>
+        <div class="photo-carousel" data-photo-carousel role="group" aria-roledescription="carousel" aria-label="Fare and commute photos">
+          <img class="photo-slide is-active" data-photo-slide src="assets/images/fare-commute-1.png" alt="Passengers riding inside a jeepney" />
+          <img class="photo-slide" data-photo-slide src="assets/images/fare-commute-2.png" alt="Commuters traveling in a jeepney" aria-hidden="true" />
+          <img class="photo-slide" data-photo-slide src="assets/images/fare-minimum-fare.png" alt="A minimum fare sign displayed beside a jeepney" aria-hidden="true" />
+          <img class="photo-slide" data-photo-slide src="assets/images/fare-driver.png" alt="Jeepney driver at the wheel" aria-hidden="true" />
+          <button class="photo-carousel-button photo-carousel-prev" type="button" data-photo-prev aria-label="Previous fare photo">‹</button>
+          <button class="photo-carousel-button photo-carousel-next" type="button" data-photo-next aria-label="Next fare photo">›</button>
+          <div class="photo-carousel-dots" role="group" aria-label="Choose a fare photo">
+            <button class="photo-carousel-dot" type="button" data-photo-dot="0" aria-label="Show fare photo 1" aria-current="true"></button>
+            <button class="photo-carousel-dot" type="button" data-photo-dot="1" aria-label="Show fare photo 2" aria-current="false"></button>
+            <button class="photo-carousel-dot" type="button" data-photo-dot="2" aria-label="Show fare photo 3" aria-current="false"></button>
+            <button class="photo-carousel-dot" type="button" data-photo-dot="3" aria-label="Show fare photo 4" aria-current="false"></button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="step3_title">Rate & share routes</h3>
+        <p data-i18n="step3_body">Help the community by rating routes or suggesting better ones.</p>
+        <div class="route-map-widget" data-route-map>
+          <div class="route-map">
+            <div class="route-map-controls" role="group" aria-label="Map controls" data-i18n-aria-label="map_controls">
+              <button type="button" data-map-zoom="in" aria-label="Zoom in" data-i18n-aria-label="map_zoom_in">+</button>
+              <button type="button" data-map-zoom="out" aria-label="Zoom out" data-i18n-aria-label="map_zoom_out">−</button>
+              <button type="button" data-map-reset aria-label="Reset map view" data-i18n-aria-label="map_reset_view" data-i18n="map_reset">Reset</button>
+            </div>
+            <svg class="route-map-canvas" viewBox="0 0 640 360" role="img" aria-labelledby="route-map-title route-map-description" preserveAspectRatio="none">
+            <title id="route-map-title" data-i18n="map_title">Example shared route map</title>
+            <desc id="route-map-description" data-i18n="map_description">A blue route connects two location markers through a neighborhood.</desc>
+            <rect width="640" height="360" fill="#eef3ed" />
+            <path d="M22 18h132v82H22zM198 16h106v106H198zM462 18h151v94H462zM32 153h105v81H32zM192 171h115v74H192zM478 158h133v87H478zM25 277h145v67H25zM208 274h94v72H208zM466 277h154v67H466z" fill="#dce8d7" />
+            <path d="M0 137h640M0 257h640M173 0v360M324 0v360M445 0v360" fill="none" stroke="#fff" stroke-width="24" />
+            <path d="M0 137h640M0 257h640M173 0v360M324 0v360M445 0v360" fill="none" stroke="#d7dee2" stroke-width="2" />
+            <path d="M77 302C102 274 137 258 173 257s58-25 58-53v-40c0-16 13-27 29-27h64c24 0 42 17 42 41v42c0 21 17 37 39 37h43c26 0 40-15 40-36v-35c0-27 19-49 48-49h40" fill="none" stroke="#1251a5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+            <g class="route-map-point" data-route-point="start" role="button" tabindex="0" aria-pressed="false" aria-label="Route start" data-i18n-aria-label="map_start">
+              <circle cx="77" cy="302" r="18" fill="transparent" />
+              <circle cx="77" cy="302" r="14" fill="#fff" stroke="#1251a5" stroke-width="7" />
+            </g>
+            <g class="route-map-point" data-route-point="destination" role="button" tabindex="0" aria-pressed="false" aria-label="Route destination" data-i18n-aria-label="map_destination">
+              <circle cx="578" cy="137" r="18" fill="transparent" />
+              <circle cx="578" cy="137" r="14" fill="#ed1c24" stroke="#fff" stroke-width="5" />
+              <circle cx="578" cy="137" r="4" fill="#fff" />
+            </g>
+            </svg>
+          </div>
+          <p class="route-map-status" role="status" aria-live="polite" data-i18n="map_instructions">Drag to pan, use + or − to zoom, or select a marker.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+  <!-- END HOME SECTION -->
+
+  <!-- ABOUT SECTION -->
+
+  <section id="about" class="page-section">
+    <article class="hero-card">
+      <h1 data-i18n="about_title">About Manong App</h1>
+      <p class="lead" data-i18n="about_intro">We're building a commuter helper for clear, landmark-based directions, transparent fares, and a constructive route community.</p>
+      <h2 data-i18n="about_who">Who it's for</h2>
+      <p data-i18n="about_who_body">Anyone commuting in Philippine cities — jeepney, bus, rail, tricycle — who prefers landmarks over street names.</p>
+      <h2 data-i18n="about_fare">Why fares matter</h2>
+      <p data-i18n="about_fare_body">Knowing the minimum fare upfront helps commuters plan and avoid surprises.</p>
+      <h2 data-i18n="about_comm">Community guidelines</h2>
+      <p data-i18n="about_comm_body">Constructive, respectful route sharing. Moderation will keep spam and unsafe content out.</p>
+      <h2 data-i18n="roadmap">Roadmap (high-level)</h2>
+      <p data-i18n="roadmap_body">Phase 1: core app & data • Phase 2: fare coverage expansion • Phase 3: community tools.</p>
+      <figure class="section-illustration">
+        <img src="/assets/images/Glossy Red Jeep with Question Mark.png" alt="A jeepney illustration with a question mark" />
+      </figure>
+    </article>
+  </section>
+  <!-- END ABOUT SECTION -->
+
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="page-section">
+    <div class="hero-card">
+      <h1 data-i18n="contact_title">Contact Us</h1>
+      <p class="lead" data-i18n="contact_intro">Questions, feedback, or partnership ideas? Send a note below.</p>
+      <form data-contact novalidate>
+        <label>
+          <span data-i18n="form_name">Name</span><br/>
+          <input name="name" placeholder="Juan Dela Cruz" required />
+        </label>
+        <label>
+          <span data-i18n="form_email">Email</span><br/>
+          <input name="email" type="email" placeholder="juan@example.com" required />
+        </label>
+        <label>
+          <span data-i18n="form_message">Message</span><br/>
+          <textarea name="message" rows="6" placeholder="Type your message here..." required></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="button" type="submit" data-i18n="form_send">Send</button>
+        </div>
+      </form>
+
+      <div class="faq">
+        <h2 data-i18n="faq_title">Frequently asked questions</h2>
+        <details>
+          <summary data-i18n="faq_q1">Is the fare shown final?</summary>
+          <p data-i18n="faq_a1">No. The site shows a minimum fare estimate for guidance only.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq_q2">Does it work without internet?</summary>
+          <p data-i18n="faq_a2">Not yet. Offline support is planned.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq_q3">Can I add my own route?</summary>
+          <p data-i18n="faq_a3">Yes, community route sharing is part of the roadmap.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq_q4">Will there be safety features?</summary>
+          <p data-i18n="faq_a4">Yes. We plan to flag unsafe segments and highlight safer alternatives.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq_q5">What cities will be supported first?</summary>
+          <p data-i18n="faq_a5">We are prioritizing major PH metros, with broader coverage to follow.</p>
+        </details>
+      </div>
+
+      <figure class="section-illustration faq-illustration">
+        <img src="assets/images/Colorful Cartoon Cityscape with Jeepney.png" alt="Colorful cityscape with a jeepney driving along the road" />
+      </figure>
+    </div>
+  </section>
+  <!-- END CONTACT SECTION -->
+
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div class="slots">
+      <span>&copy; <span id="year"></span> Manong App — <span data-i18n="footer_rights">All rights reserved.</span></span>
+      <a href="#" data-i18n="footer_privacy">Privacy</a>
+    </div>
+    <div class="slots">
+      <!-- Reserved slots for future social links -->
+      <span class="help">Placeholders for future icons/links</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+  // Image Slider
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.slider-image');
+  const dots = document.querySelectorAll('.dot');
+  
+  function showSlide(n) {
+    if (n >= slides.length) currentSlide = 0;
+    if (n < 0) currentSlide = slides.length - 1;
+    
+    slides.forEach(slide => slide.classList.remove('active'));
+    dots.forEach(dot => dot.classList.remove('active'));
+    
+    slides[currentSlide].classList.add('active');
+    dots[currentSlide].classList.add('active');
+  }
+  
+  function nextSlide() {
+    currentSlide++;
+    showSlide(currentSlide);
+  }
+  
+  function prevSlide() {
+    currentSlide--;
+    showSlide(currentSlide);
+  }
+  
+  document.querySelector('.slider-btn.next')?.addEventListener('click', nextSlide);
+  document.querySelector('.slider-btn.prev')?.addEventListener('click', prevSlide);
+  
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      currentSlide = index;
+      showSlide(currentSlide);
+    });
+  });
+  
+  // Auto-advance every 5 seconds
+  setInterval(nextSlide, 5000);
+</script>
+
+</body>
+</html>
